@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Wanyi Painting Studio System</title>
+    <link rel="stylesheet" href="./assets/styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <div class="brand">
+          <div class="brand-mark">W</div>
+          <div>
+            <h1>Wanyi Painting Studio System</h1>
+            <p>Slade Painting preparation archive</p>
+          </div>
+        </div>
+
+        <nav class="nav" aria-label="Studio modules">
+          <button class="nav-item active" data-view="works">Works Archive</button>
+          <button class="nav-item" data-view="critique">Critique Log</button>
+          <button class="nav-item" data-view="research">Artist Research</button>
+          <button class="nav-item" data-view="music">Music Translation Lab</button>
+          <button class="nav-item" data-view="portfolio">Slade Portfolio Builder</button>
+          <button class="nav-item" data-view="relational">Relational Structures</button>
+          <button class="nav-item" data-view="statement">Statement Lab</button>
+          <button class="nav-item" data-view="interview">Interview Prep</button>
+          <button class="nav-item" data-view="weekly">Weekly Studio Plan</button>
+        </nav>
+
+        <div class="sidebar-actions">
+          <button class="ghost-button" id="exportJson">Export JSON</button>
+          <button class="ghost-button" id="exportSnapshot">Export GitHub Page</button>
+          <label class="ghost-button file-label">
+            Import JSON
+            <input id="importJson" type="file" accept="application/json" />
+          </label>
+          <button class="ghost-button danger" id="resetDemo">Reset Demo</button>
+        </div>
+      </aside>
+
+      <main class="main">
+        <header class="topbar">
+          <div>
+            <p class="kicker" id="viewKicker">Studio Archive</p>
+            <h2 id="viewTitle">Works Archive</h2>
+          </div>
+          <p class="save-state" id="saveState">Saved locally</p>
+        </header>
+        <section id="appRoot" class="view" aria-live="polite"></section>
+      </main>
+    </div>
+
+    <script src="./assets/app.js"></script>
+  </body>
+</html>
